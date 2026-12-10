@@ -1,4 +1,5 @@
 import Module from './lib/ffish.js';
+import { isLegacyPgn4, convertChessComPgn } from './chesscom.js';
 
 let ffish = null;
 let isInitialized = false;
@@ -113,6 +114,11 @@ function getBoardDimensions(variant) {
 function pgn4ToPgn(pgn4Text, overrideVariant, userFiles, userRanks) {
     if (!isInitialized) {
         throw new Error('Chess engine not initialized');
+    }
+
+    // Newer chess.com exports use (almost) standard SAN instead of PGN4 coordinates
+    if (!isLegacyPgn4(pgn4Text)) {
+        return convertChessComPgn(ffish, pgn4Text, overrideVariant);
     }
 
     // Clean up PGN4 text - equivalent to Python regex substitutions

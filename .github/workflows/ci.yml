@@ -35,6 +35,7 @@ jobs:
         echo "Running basic pattern validation tests..."
         node test_suite.js
         echo "✅ Pattern validation tests completed"
+        node tests/chesscom.test.mjs
         echo "ℹ️ Full tests require browser environment (see browser tests below)"
       
     - name: Start development server
@@ -150,5 +151,6 @@ jobs:
         echo "Checking JavaScript syntax..."
         node -c script.js
         node -c test_suite.js
+        node --check chesscom.js
         echo "✅ All JavaScript files have valid syntax"
         

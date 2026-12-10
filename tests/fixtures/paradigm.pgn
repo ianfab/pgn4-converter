@@ -1,0 +1,21 @@
+[Site "https://www.chess.com/variants/game/114857725"]
+[Date "2026.12.09"]
+[White "boiled-flower"]
+[Black "ubdip"]
+[Result "0-1"]
+[BlackElo "1915"]
+[FEN "rξξnkqnr/pppppppp/8/8/8/8/PPPPPPPP/RΞΞNKQNR w KQkq - 0 1 - ξ:v1s1*|(v1|s1)->v1s1 prm/p8nqrξ"]
+[GameOver "1"]
+[Termination "Forfeit on time"]
+[TimeControl "180+2"]
+[UTCDate "2026.12.09"]
+[UTCTime "18:39:31.434"]
+[Variant "Paradigm Chess30"]
+[WhiteElo "1550"]
+[CurrentMove "9"]
+
+1. d3 {[%clk 0:02:57.181] [%ts 4989]} 1... e5 {[%clk 0:02:58.965] [%ts 8156]}
+2. Ξd2 {[%clk 0:02:50.893] [%ts 16616]} 2... c6 {[%clk 0:02:58.08] [%ts 19651]}
+3. Ξc3 {[%clk 0:02:47.527] [%ts 25189]} 3... d5 {[%clk 0:02:57.654] [%ts 27765]}
+4. Ξxe5 {[%clk 0:02:43.866] [%ts 33600]} 4... Ξxe5 {[%clk 0:02:57.616] [%ts 35788]}
+5. T {[%clk 0:01:33.641] [%ts 106013]} 0-1

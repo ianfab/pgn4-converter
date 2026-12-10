@@ -11,6 +11,21 @@ A web-based converter that transforms PGN4 format files to standard PGN format u
 - ✅ **Added Comprehensive Tests**: Unit tests and browser-based integration tests
 - ✅ **CI/CD Pipeline**: Automated testing with GitHub Actions
 
+## Supported input formats
+
+1. **Legacy PGN4** (14x14 coordinates, e.g. `1. h5-h7 .. g10-g8`, gating as `&@yH-f11`)
+2. **New chess.com variants PGN export** (since late 2026), e.g.
+   ```
+   [Variant "Seirawan Chess"]
+   1. e4 {[%clk 0:09:52.39]} 1... c5 2. Nf3&P 2... Nc6&H@b8 ... 8. O-O&E@h1 ... 31. R 0-1
+   ```
+   The format is detected automatically. The converter maps the chess.com variant name to the
+   Fairy-Stockfish variant, gating (`&H@b8` → `/H`, `&P` = no gating) and duck moves
+   (`&Θ@e6` → `,e6`), chess.com-specific piece letters (paradigm `Ξ`, chaturanga `F`/`I`,
+   gothic `E`/`H`), the chess.com FEN, and drops game-end markers such as `R` (resign) or `T` (timeout).
+   Tested with Seirawan, King of the Hill, Chess960, Horde, Paradigm, Chaturanga, Gothic and Duck chess
+   (see `tests/fixtures`, run `node tests/chesscom.test.mjs`).
+
 ## Features
 
 - **Convert PGN4 to PGN**: Transforms coordinate notation (e.g., `g2-g4`) to algebraic notation (e.g., `e4`)

@@ -10,7 +10,7 @@
     "dev": "npm run setup && serve .",
     "build": "npm run copy-assets && echo 'Static site ready for deployment'",
     "start": "npm run setup && serve .",
-    "test": "npm run setup && node test_validation.js",
+    "test": "npm run setup && node tests/chesscom.test.mjs",
     "postinstall": "npm run copy-assets"
   },
   "dependencies": {
