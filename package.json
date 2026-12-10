@@ -17,8 +17,8 @@
     "ffish-es6": "^0.7.8"
   },
   "devDependencies": {
-    "serve": "^14.0.1",
-    "playwright": "^1.40.0"
+    "playwright": "^1.65.2",
+    "serve": "^14.0.1"
   },
   "keywords": [
     "chess",
